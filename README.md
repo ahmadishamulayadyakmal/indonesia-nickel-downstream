@@ -1,3 +1,5 @@
+Moved to https://github.com/ahmadishamulayadyakmal/critical-minerals-market/tree/main/indonesia-nickel-downstream
+
 # Indonesia Nickel Downstream: What the 2020 Ore Export Ban Actually Changed
 
 A business-insight analysis of Indonesia's nickel industry, 2015–2025.
